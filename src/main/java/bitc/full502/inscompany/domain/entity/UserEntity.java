@@ -23,9 +23,6 @@ public class UserEntity {
     private String password;
 
     @Column(nullable = false)
-    private String checkPassword;
-
-    @Column(nullable = false)
     private String name;
 
     @Column(nullable = false)
