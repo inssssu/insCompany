@@ -41,4 +41,5 @@ public class BoardListController {
         return "/user/board/boardDetailPage";
     }
 
+
 }

@@ -14,4 +14,6 @@ public interface BoardService {
     void incrementViewCount(int id);
 
     BoardDTO findById(int id);
+
+    void boardWrite(BoardDTO board);
 }

@@ -35,4 +35,11 @@ public class BoardServiceImpl implements BoardService {
     public BoardDTO findById(int id) {
         return null;
     }
+
+    @Override
+    public void boardWrite(BoardDTO dto) {
+
+        BoardEntity entity = dto.toEntity();
+        boardRepository.save(entity);
+    }
 }

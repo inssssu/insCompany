@@ -29,7 +29,7 @@
             </div>
             <div class="d-flex" th:if="${session.user != null}">
                 <span class="me-3 fw-semibold" style="color: white">
-                    <span th:text="${session.user.userId} + '님 반갑습니다'"></span>
+                    <span th:text="${session.user.userId} + ' 님 반갑습니다'"></span>
                 </span>
                 <a href="/auth/logout" class="btn btn-outline-light btn-sm">로그아웃</a>
             </div>
